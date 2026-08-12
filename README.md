@@ -37,4 +37,4 @@ Not grammar fixes. Real strategic upgrades:
 | **New sections** | Future Prospects, Policy Framework |
 | **Stronger conclusions** | "The time to act is now" |
 
-## Files in This Repo
+## Files
