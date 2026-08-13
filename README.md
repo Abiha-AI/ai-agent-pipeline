@@ -1,4 +1,4 @@
-# 🤖 AI Agent Pipeline: Writer → Editor
+# AI Agent Pipeline: Writer to Editor
 
 A two-agent AI system demonstrating **agentic orchestration** — the shift from "one prompt, one answer" to specialized AI agents collaborating on a task.
 
