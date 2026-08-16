@@ -38,3 +38,11 @@ Not grammar fixes. Real strategic upgrades:
 | **Stronger conclusions** | "The time to act is now" |
 
 ## Files
+ai-agent-pipeline/
+├── pipeline.py              # Main pipeline (Llama 3.3)
+├── Quantum_Computing_Current_State_raw.txt
+├── Quantum_Computing_Current_State_final.txt
+├── Sustainable_Agriculture_Practi_raw.txt
+├── Sustainable_Agriculture_Practi_final.txt
+├── .gitignore
+└── README.md
